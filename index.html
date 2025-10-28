@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salão de Beleza Thea - Manicure e Pedicure Premium</title>
+    <meta name="description" content="Salão de beleza especializado em manicure, pedicure e tratamentos de unhas. Agende seu horário!">
+    <meta name="keywords" content="manicure, pedicure, unhas, beleza, salão">
+    <meta property="og:title" content="Salão de Beleza Thea">
+    <meta property="og:description" content="Tratamentos de manicure e pedicure premium">
+    <meta name="twitter:title" content="Salão de Beleza Thea">
+    <meta name="twitter:description" content="Tratamentos de manicure e pedicure premium">
+
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+    <style>
+        .logo-container img {
+            max-height: 48px;
+            width: auto;
+            object-fit: contain;
+        }
+    </style>
+
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary-color: #ec4899;
+            --secondary-color: #fdf2f8;
+            --accent-color: #be185d;
+            --text-dark: #1f2937;
+            --text-light: #6b7280;
+        }
+        
+        .dark {
+            --primary-color: #ec4899;
+            --secondary-color: #1f2937;
+            --accent-color: #f472b6;
+            --text-dark: #f9fafb;
+            --text-light: #d1d5db;
+        }
+    }
+
+    @layer base {
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            color: var(--text-dark);
+        }
+        
+        h1, h2, h3 {
+            color: var(--text-dark);
+            font-weight: 700;
+        }
+    }
+
+    @layer components {
+        .btn-primary {
+            @apply px-6 py-3 bg-[var(--primary-color)] text-white rounded-lg font-semibold hover:bg-[var(--accent-color)] transition-all;
+        }
+        
+        .section-padding {
+            @apply py-16 px-4;
+        }
+        
+        .container-custom {
+            @apply max-w-6xl mx-auto;
+        }
+    }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    <script type="text/babel" src="components/DarkModeToggle.js"></script>
+    <script type="text/babel" src="components/Header.js"></script>
+    <script type="text/babel" src="components/Hero.js"></script>
+    <script type="text/babel" src="components/Services.js"></script>
+    <script type="text/babel" src="components/Gallery.js"></script>
+    <script type="text/babel" src="components/ContactModal.js"></script>
+    <script type="text/babel" src="components/BookingPage.js"></script>
+    <script type="text/babel" src="components/ReviewPage.js"></script>
+    <script type="text/babel" src="components/FloatingBookingButton.js"></script>
+    <script type="text/babel" src="components/Reviews.js"></script>
+    <script type="text/babel" src="components/Footer.js"></script>
+    <script type="text/babel" src="utils/storage.js"></script>
+    <script type="text/babel" src="app.js"></script>
+</body>
+</html>

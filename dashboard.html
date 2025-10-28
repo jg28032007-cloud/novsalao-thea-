@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Salão Thea</title>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.9/dist/chart.umd.min.js"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+    
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary-color: #ec4899;
+            --secondary-color: #fdf2f8;
+            --accent-color: #be185d;
+        }
+    }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    <script type="text/babel" src="components/admin/Toast.js"></script>
+    <script type="text/babel" src="components/admin/ConfirmDialog.js"></script>
+    <script type="text/babel" src="components/admin/Sidebar.js"></script>
+    <script type="text/babel" src="components/admin/DashboardStats.js"></script>
+    <script type="text/babel" src="components/admin/ProfileManager.js"></script>
+    <script type="text/babel" src="components/admin/GalleryManager.js"></script>
+    <script type="text/babel" src="components/admin/ServicesManager.js"></script>
+    <script type="text/babel" src="components/admin/AppointmentsManager.js"></script>
+    <script type="text/babel" src="components/admin/ReviewsManager.js"></script>
+    <script type="text/babel" src="components/admin/LogoManager.js"></script>
+    <script type="text/babel" src="utils/storage.js"></script>
+    <script type="text/babel" src="dashboard-app.js"></script>
+</body>
+</html>
